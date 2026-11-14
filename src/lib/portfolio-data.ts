@@ -4,9 +4,10 @@ export const portfolio = {
   location: "Mountain View, CA",
   email: "basundhara17061996@gmail.com",
   navItems: [
-    { label: "Work", href: "#work" },
-    { label: "Writing", href: "#writing" },
-    { label: "Contact", href: "#contact" },
+    { label: "Work", href: "/#work" },
+    { label: "Talks & writing", href: "/#talks-writing" },
+    { label: "Publications", href: "/#publications" },
+    { label: "Contact", href: "/#contact" },
   ],
   profileLinks: [
     {
@@ -48,7 +49,7 @@ export const portfolio = {
       period: "Oct 2024 - Present",
       title: "Envoy open-source networking",
       description:
-        "Active Envoy contributor and code owner. Designed and upstreamed reverse tunnel support for Envoy Proxy, and continue work around proxy extensibility and secure service communication.",
+        "Active Envoy contributor and CODEOWNER. Designed and upstreamed reverse tunnel support, maintains envoyproxy/java-control-plane, and presented at Envoy and CNCF events in 2026.",
       logo: "envoy",
     },
     {
@@ -80,6 +81,109 @@ export const portfolio = {
       logo: "cisco",
     },
   ],
+  talks: [
+    {
+      title: "Beyond OS Sockets: Custom Socket Interfaces in Envoy",
+      event: "Virtual EnvoyCon 2026 (CNCF)",
+      date: "May 7, 2026",
+      publishedAt: "2026-05-07",
+      description:
+        "Solo talk on Envoy's SocketInterface API: reverse tunnels to reach services behind NAT, and a VPP/VCL user-space socket interface.",
+      tags: ["Envoy", "Socket interfaces", "Reverse tunnels", "VPP / VCL"],
+      eventUrl:
+        "https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-virtual-envoycon-2026/",
+      videoUrl: "https://www.youtube.com/watch?v=DKJosN9UXzY",
+    },
+    {
+      title: "Beyond Filters: Practical Envoy Dynamic Module Use Cases",
+      event: "Virtual EnvoyCon: 10 Year Anniversary Edition (CNCF)",
+      date: "Oct 14, 2026",
+      publishedAt: "2026-10-14",
+      description:
+        "With Rohit Agrawal (Databricks). Rust dynamic modules for a Prometheus stats sink that runs off Envoy's main thread, and a unified access-logging module.",
+      tags: ["Envoy", "Rust", "Dynamic modules", "Observability"],
+      eventUrl:
+        "https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-virtual-envoycon-10-year-anniversary-edition/",
+      videoUrl: "https://www.youtube.com/watch?v=319MJDmv6rY",
+    },
+    {
+      title: "Extending Envoy for Secure, Scalable Connectivity",
+      event:
+        "KubeCon + CloudNativeCon North America 2026, EnvoyCon track, Salt Lake City",
+      date: "Nov 9, 2026",
+      publishedAt: "2026-11-09",
+      description:
+        "With Hong Sng (Databricks). Production use of Envoy Rust dynamic modules: custom endpoint discovery and per-request routing across a large, changing fleet of tenant VMs, and moving governance logic from sidecars into Envoy.",
+      tags: ["Envoy", "Rust", "Dynamic modules", "Service connectivity"],
+      eventUrl:
+        "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1363972",
+    },
+  ],
+  publications: [
+    {
+      title:
+        "CASPER: Carbon-Aware Scheduling and Provisioning for Distributed Web Services",
+      venue: "IGSC 2023 (ACM)",
+      year: "2023",
+      summary: "Best Paper runner-up. ~90+ citations.",
+      authors:
+        "Authors: Abel Souza, Shruti Jasoria, Basundhara Chakrabarty, Alexander Bridgwater, Axel Lundberg, Filip Skogh, Ahmed Ali-Eldin, David Irwin, Prashant Shenoy.",
+      tags: ["Carbon-aware scheduling", "Distributed systems"],
+      links: [
+        { label: "DOI", href: "https://doi.org/10.1145/3634769.3634812" },
+        {
+          label: "PDF",
+          href: "https://lass.cs.umass.edu/papers/pdf/igsc2023-casper.pdf",
+        },
+      ],
+    },
+    {
+      title: "Secured Routing Paradigm for Intelligent Transportation Systems",
+      venue: "ICCCNT 2020",
+      year: "2020",
+      authors: "With Harish Krishnamoorthy and S. Nandakumar.",
+      tags: ["Routing security", "Intelligent transportation"],
+    },
+    {
+      title: "A Blockchain-Based COVID-19 Protection Framework",
+      venue: "Springer Lecture Notes in Electrical Engineering",
+      year: "2021",
+      authors: "With Harish Krishnamoorthy.",
+      tags: ["Blockchain", "Public health"],
+    },
+  ],
+  externalWriting: [
+    {
+      title: "Designing Secure Cross-Cluster Communication for Nutanix",
+      date: "Feb 2026",
+      publishedAt: "2026-02",
+      publisher: "Nutanix Tech Center",
+      summary:
+        "Four-part Nutanix engineering series on the reverse tunnel architecture.",
+      tags: ["Reverse tunnels", "Cross-cluster communication", "Nutanix"],
+      links: [
+        {
+          label: "Part 1: Introducing reverse tunnels",
+          href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part1-introducing-reverse-tunnels",
+        },
+        {
+          label: "Part 2: Reverse tunnel initiation",
+          href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part2-reverse-tunnel-initiation",
+          coauthoredWith: "Aditya Jaltade",
+        },
+        {
+          label: "Part 3: Reverse tunnel acceptance",
+          href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part3-reverse-tunnel-acceptance",
+          coauthoredWith: "Aditya Jaltade",
+        },
+        {
+          label: "Part 4: Life of a data request",
+          href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part4-life-of-a-data-request",
+          coauthoredWith: "Aditya Jaltade",
+        },
+      ],
+    },
+  ],
   credentials: [
     "MS in Computer Science, University of Massachusetts Amherst",
     "B.Tech in Electronics and Communications Engineering, VIT",
@@ -98,3 +202,36 @@ export const portfolio = {
 
 export type PortfolioLink = (typeof portfolio.profileLinks)[number];
 export type TimelineEntry = (typeof portfolio.timeline)[number];
+
+export type EntryLink = { label: string; href: string };
+
+export type Talk = {
+  title: string;
+  event: string;
+  date: string;
+  publishedAt: string;
+  description: string;
+  tags: readonly string[];
+  eventUrl: string;
+  videoUrl?: string;
+};
+
+export type Publication = {
+  title: string;
+  venue: string;
+  year: string;
+  summary?: string;
+  authors: string;
+  tags: readonly string[];
+  links?: readonly EntryLink[];
+};
+
+export type ExternalWriting = {
+  title: string;
+  date: string;
+  publishedAt: string;
+  publisher: string;
+  summary: string;
+  tags: readonly string[];
+  links: readonly (EntryLink & { coauthoredWith?: string })[];
+};

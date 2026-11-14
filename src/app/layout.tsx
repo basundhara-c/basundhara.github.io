@@ -21,6 +21,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  openGraph: {
+    title: portfolio.name,
+    description:
+      "Software engineer focused on secure cloud networking, Envoy Proxy, distributed systems, and network security.",
+    url: portfolio.siteUrl,
+    siteName: portfolio.name,
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: portfolio.name,
+    description:
+      "Software engineer focused on secure cloud networking, Envoy Proxy, distributed systems, and network security.",
+  },
 };
 
 export default function RootLayout({

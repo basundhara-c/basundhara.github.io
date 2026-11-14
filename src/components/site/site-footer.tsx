@@ -19,8 +19,8 @@ export function SiteFooter() {
                 key={link.label}
                 href={link.href}
                 target="_blank"
-                rel="noreferrer"
-                aria-label={link.label}
+                rel="noopener noreferrer"
+                aria-label={`${link.label} (opens in new tab)`}
                 title={link.label}
                 className="inline-flex size-7 items-center justify-center rounded-md text-foreground transition-colors hover:bg-[#f5faf7]"
               >

@@ -22,8 +22,12 @@ export function ProfileLinkButtons({
             key={link.label}
             href={link.href}
             target={link.href.startsWith("http") ? "_blank" : undefined}
-            rel={link.href.startsWith("http") ? "noreferrer" : undefined}
-            aria-label={iconOnly ? link.label : undefined}
+            rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+            aria-label={
+              iconOnly
+                ? `${link.label}${link.href.startsWith("http") ? " (opens in new tab)" : ""}`
+                : undefined
+            }
             title={iconOnly ? link.label : undefined}
             className={cn(
               buttonVariants({
@@ -35,6 +39,9 @@ export function ProfileLinkButtons({
           >
             <BrandIcon name={link.kind} />
             {iconOnly ? null : link.label}
+            {iconOnly || !link.href.startsWith("http") ? null : (
+              <span className="sr-only">(opens in new tab)</span>
+            )}
           </a>
         );
       })}

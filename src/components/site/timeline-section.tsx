@@ -6,8 +6,13 @@ import { portfolio } from "@/lib/portfolio-data";
 
 export function TimelineSection() {
   return (
-    <section id="work" className="scroll-mt-20">
+    <section
+      id="work"
+      aria-labelledby="work-heading"
+      className="scroll-mt-28 md:scroll-mt-20"
+    >
       <SectionHeading
+        id="work-heading"
         eyebrow="Work"
         title="Where I have worked and what I built."
         icon={Milestone}
