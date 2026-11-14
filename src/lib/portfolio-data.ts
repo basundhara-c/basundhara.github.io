@@ -96,6 +96,7 @@ export const portfolio = {
       eventUrl:
         "https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-virtual-envoycon-2026/",
       videoUrl: "https://www.youtube.com/watch?v=DKJosN9UXzY",
+      youtubeId: "DKJosN9UXzY",
     },
     {
       title: "Beyond Filters: Practical Envoy Dynamic Module Use Cases",
@@ -108,6 +109,7 @@ export const portfolio = {
       eventUrl:
         "https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-virtual-envoycon-10-year-anniversary-edition/",
       videoUrl: "https://www.youtube.com/watch?v=319MJDmv6rY",
+      youtubeId: "319MJDmv6rY",
     },
     {
       title: "Extending Envoy for Secure, Scalable Connectivity",
@@ -168,20 +170,41 @@ export const portfolio = {
         {
           label: "Part 1: Introducing reverse tunnels",
           href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part1-introducing-reverse-tunnels",
+          imageUrl:
+            "https://resources.nutanix.com/is/image/nutanix/tc_dscccfn_part1_featured?network=on&dpr=off&wid=800&qlt=80&fmt=webp-alpha",
+          date: "Feb 2, 2026",
+          author: "Aditya Jaltade",
+          summary:
+            "Why Nutanix built reverse connections into Envoy to reach on-prem clusters without opening inbound ports.",
         },
         {
           label: "Part 2: Reverse tunnel initiation",
           href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part2-reverse-tunnel-initiation",
+          imageUrl:
+            "https://resources.nutanix.com/is/image/nutanix/tc_dscccfn_part2_featured?network=on&dpr=off&wid=800&qlt=80&fmt=webp-alpha",
+          date: "Feb 3, 2026",
+          summary:
+            "How the downstream Envoy initiates reverse tunnels using custom listeners, socket interfaces and IOHandles.",
           coauthoredWith: "Aditya Jaltade",
         },
         {
           label: "Part 3: Reverse tunnel acceptance",
           href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part3-reverse-tunnel-acceptance",
+          imageUrl:
+            "https://resources.nutanix.com/is/image/nutanix/tc_dscccfn_part3_featured?network=on&dpr=off&wid=800&qlt=80&fmt=webp-alpha",
+          date: "Feb 4, 2026",
+          summary:
+            "How the upstream Envoy accepts and validates tunnels, then hands sockets to a per-worker socket manager.",
           coauthoredWith: "Aditya Jaltade",
         },
         {
           label: "Part 4: Life of a data request",
           href: "https://www.nutanix.com/tech-center/blog/designing-secure-cross-cluster-communications-for-nutanix-part4-life-of-a-data-request",
+          imageUrl:
+            "https://resources.nutanix.com/is/image/nutanix/tc_dscccfn_part4_featured?network=on&dpr=off&wid=800&qlt=80&fmt=webp-alpha",
+          date: "Feb 5, 2026",
+          summary:
+            "How a cloud-side request picks an existing tunnel and rides it with HTTP/2 multiplexing.",
           coauthoredWith: "Aditya Jaltade",
         },
       ],
@@ -221,6 +244,7 @@ export type Talk = {
   tags: readonly string[];
   eventUrl: string;
   videoUrl?: string;
+  youtubeId?: string;
 };
 
 export type Publication = {
@@ -240,5 +264,11 @@ export type ExternalWriting = {
   publisher: string;
   summary: string;
   tags: readonly string[];
-  links: readonly (EntryLink & { coauthoredWith?: string })[];
+  links: readonly (EntryLink & {
+    date: string;
+    summary: string;
+    imageUrl?: string;
+    author?: string;
+    coauthoredWith?: string;
+  })[];
 };
