@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+
+import {
+  GoogleTagManagerNoScript,
+  GoogleTagManagerScript,
+} from "@/components/site/google-tag-manager";
 import { portfolio } from "@/lib/portfolio-data";
 import "./globals.css";
 
@@ -48,7 +53,11 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full`}
     >
-      <body className="flex min-h-full flex-col antialiased">{children}</body>
+      <body className="flex min-h-full flex-col antialiased">
+        <GoogleTagManagerNoScript />
+        {children}
+        <GoogleTagManagerScript />
+      </body>
     </html>
   );
 }
