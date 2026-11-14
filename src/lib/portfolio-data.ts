@@ -1,6 +1,9 @@
 export const portfolio = {
   name: "Basundhara Chakrabarty",
-  siteUrl: "https://basundara.dev",
+  siteUrl: "https://basundhara.dev",
+  jobTitle: "Software Engineer",
+  description:
+    "Software engineer at Databricks focused on secure cloud networking, Envoy Proxy, distributed systems, and network security. Envoy CODEOWNER who originated the Envoy reverse tunnels design.",
   location: "Mountain View, CA",
   email: "basundhara17061996@gmail.com",
   navItems: [
@@ -197,6 +200,10 @@ export const portfolio = {
       "Reach out about cloud networking infrastructure, proxy systems, distributed systems research, or open-source Envoy work.",
     cta: "Email Basundhara",
   },
+  machineReadableLinks: [
+    { label: "llms.txt", href: "/llms.txt" },
+    { label: "Sitemap", href: "/sitemap.xml" },
+  ],
   footerNote: "Open-source proxies and infrastructure engineering.",
 } as const;
 

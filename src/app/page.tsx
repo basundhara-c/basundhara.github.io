@@ -5,6 +5,7 @@ import { EntryListSection } from "@/components/site/entry-list-section";
 import { HeroSection } from "@/components/site/hero-section";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
+import { StructuredData } from "@/components/site/structured-data";
 import { TimelineSection } from "@/components/site/timeline-section";
 import { Separator } from "@/components/ui/separator";
 import {
@@ -62,6 +63,7 @@ export default function Home() {
 
   return (
     <>
+      <StructuredData />
       <SiteHeader />
 
       <main id="main" className="flex-1 bg-background text-foreground">

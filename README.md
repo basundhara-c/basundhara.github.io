@@ -1,6 +1,6 @@
 # Basundara Portfolio
 
-A compact portfolio for `basundara.dev`, built with Next.js App Router,
+A compact portfolio for `basundhara.dev` (hosted on Vercel), built with Next.js App Router,
 Tailwind CSS, and shadcn/ui.
 
 Site content (timeline, talks, writing, publications) lives in

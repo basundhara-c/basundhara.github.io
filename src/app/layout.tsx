@@ -20,26 +20,43 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(portfolio.siteUrl),
-  title: portfolio.name,
-  description:
-    "Software engineer focused on secure cloud networking, Envoy Proxy, distributed systems, and network security.",
+  title: `${portfolio.name}: ${portfolio.jobTitle}, Envoy Proxy and Cloud Networking`,
+  description: portfolio.description,
+  authors: [{ name: portfolio.name, url: portfolio.siteUrl }],
+  creator: portfolio.name,
+  keywords: [
+    portfolio.name,
+    "Envoy Proxy",
+    "Envoy reverse tunnels",
+    "Envoy dynamic modules",
+    "cloud networking",
+    "distributed systems",
+    "Databricks",
+  ],
+  robots: { index: true, follow: true },
   alternates: {
     canonical: "/",
   },
+  // favicon.ico is the fallback for browsers without SVG favicon support.
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
   openGraph: {
     title: portfolio.name,
-    description:
-      "Software engineer focused on secure cloud networking, Envoy Proxy, distributed systems, and network security.",
+    description: portfolio.description,
     url: portfolio.siteUrl,
     siteName: portfolio.name,
     locale: "en_US",
-    type: "website",
+    type: "profile",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: portfolio.name,
-    description:
-      "Software engineer focused on secure cloud networking, Envoy Proxy, distributed systems, and network security.",
+    description: portfolio.description,
   },
 };
 
