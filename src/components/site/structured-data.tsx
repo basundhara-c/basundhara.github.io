@@ -1,4 +1,4 @@
-import { portfolio } from "@/lib/portfolio-data";
+import { portfolio, type Talk } from "@/lib/portfolio-data";
 
 // schema.org JSON-LD so search and answer engines can identify the person,
 // their profiles, and their talks and papers as structured facts.
@@ -31,12 +31,12 @@ function buildStructuredData() {
       .map((link) => link.href),
   };
 
-  const talks = portfolio.talks.map((talk) => ({
+  const talks = portfolio.talks.map((talk: Talk) => ({
     "@type": "CreativeWork",
     name: talk.title,
     description: talk.description,
     datePublished: talk.publishedAt,
-    url: "videoUrl" in talk ? talk.videoUrl : talk.eventUrl,
+    url: talk.videoUrl ?? talk.eventUrl,
     author: { "@id": personId },
     about: talk.event,
   }));

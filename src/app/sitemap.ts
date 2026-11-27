@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { portfolio } from "@/lib/portfolio-data";
+import { portfolio, type Talk } from "@/lib/portfolio-data";
 
 export const dynamic = "force-static";
 
@@ -8,8 +8,8 @@ export const dynamic = "force-static";
 // the home page, so they're declared as video entries for that URL, which
 // makes them eligible for Google video results.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const videos = portfolio.talks.flatMap((talk) =>
-    "youtubeId" in talk
+  const videos = portfolio.talks.flatMap((talk: Talk) =>
+    talk.youtubeId
       ? [
           {
             title: talk.title,

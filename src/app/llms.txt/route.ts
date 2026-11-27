@@ -1,4 +1,4 @@
-import { portfolio } from "@/lib/portfolio-data";
+import { portfolio, type Talk } from "@/lib/portfolio-data";
 
 export const dynamic = "force-static";
 
@@ -19,8 +19,8 @@ function buildLlmsTxt(): string {
     "",
     "## Talks",
     "",
-    ...portfolio.talks.map((talk) => {
-      const url = "videoUrl" in talk ? talk.videoUrl : talk.eventUrl;
+    ...portfolio.talks.map((talk: Talk) => {
+      const url = talk.videoUrl ?? talk.eventUrl;
       return `- [${talk.title}](${url}): ${talk.event}, ${talk.date}. ${talk.description}`;
     }),
     "",

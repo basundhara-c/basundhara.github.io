@@ -122,6 +122,8 @@ export const portfolio = {
       tags: ["Envoy", "Rust", "Dynamic modules", "Service connectivity"],
       eventUrl:
         "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1363972",
+      videoUrl: "https://www.youtube.com/watch?v=eksnQqxu9Qk",
+      youtubeId: "eksnQqxu9Qk",
     },
   ],
   publications: [
